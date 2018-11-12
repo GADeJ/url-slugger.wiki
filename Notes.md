@@ -1,0 +1,13 @@
+Initial thoughts:
+
+My initial implementation will be KISS. But as I'm designing and implementing this project I will keep a track of my thoughts of a final best case scenario implementation.
+
+* Producing random slugs while reducing database insert collisions could be achieved by adding a time stand to the algorithm.
+
+* I may implement a list of words that are not allowed to be produced the the random slug algorithm. Also, it should return an error for customs slugs.
+
+* Shortened urls can not be create to the local domain.
+
+* Traffic rate: If one of my shortened url lands in Twitter and is accessed at a high rate should I use an in memory data store such as Redis or Memcached?
+
+*
