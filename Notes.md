@@ -4,7 +4,7 @@ My initial implementation will be KISS. But as I'm designing and implementing th
 
 * Producing random slugs while reducing database insert collisions could be achieved by adding a time stand to the algorithm.
 
-* I may implement a list of words that are not allowed to be produced the the random slug algorithm. Also, it should return an error for customs slugs.
+* I may implement a list of words (database?) that are not allowed to be produced the the random slug algorithm. Also, it should return an error for customs slugs. Only search for word that its length is less than the max slug length.
 
 * Shortened urls can not be create to the local domain.
 
