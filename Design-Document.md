@@ -9,9 +9,9 @@ System architecture:
 
 * Mysql
 * Nodejs
-* * Modules:
-* * * Mysql
-* * * 
+  * Modules:
+    * Mysql
+    * ...
 
 
 Selected development environment:
