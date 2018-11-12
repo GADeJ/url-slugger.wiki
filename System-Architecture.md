@@ -1,7 +1,7 @@
 System architecture:
 
-Mysql
-Nodejs
-Modules:
-Mysql
-...
+* Mysql
+* Nodejs
+   * Modules:
+   * Mysql
+   * ...
