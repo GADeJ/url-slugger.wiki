@@ -1,4 +1,4 @@
-Welcome to the url-slug wiki!
+# Welcome to the url-slug wiki!
 
 ## Links:
 
