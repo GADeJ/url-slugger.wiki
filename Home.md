@@ -7,3 +7,4 @@
 
 * [Notes](https://github.com/GADeJ/url-slugger/wiki/Notes)
 
+* [TODO](https://github.com/GADeJ/url-slugger/wiki/TODO)
