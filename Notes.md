@@ -8,10 +8,14 @@ My initial implementation will be KISS. But as I'm designing and implementing th
 
 * I may implement a list of words that are not allowed to be produced by the random slug method. Also, it should return an error the a custom slug is submitted and it's in the list on not allowed words.
 
-  'Future implementation'
+  `Future implementation`
 
 * Shortened urls can not be create to the local domain.
 
-* Traffic rate: If one of my shortened url lands in Twitter and is accessed at a high rate should I use an in memory data store such as Redis or Memcached?
+  `Future implementation`
 
-*
+* Traffic rate: ie: if one of my shortened url lands on Twitter and is accessed at a high rate should I use an in memory data store such as Redis or Memcached to handle data access?
+
+  `Great idea but outside of the scope`
+
+* Do not return url for custom slugs.
