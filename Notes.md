@@ -4,9 +4,11 @@ My initial implementation will be KISS. But as I'm designing and implementing th
 
 * Producing random slugs while reducing database insert collisions could be achieved by adding a timestamp to the algorithm.
 
-  * I was able to achieve this by using an open source library
+  `I was able to achieve this by using an open source library`
 
-* I may implement a list of words (database?) that are not allowed to be produced with the random slug algorithm. Also, it should return an error for customs slugs. Only search for word that its length is less than the max slug length.
+* I may implement a list of words that are not allowed to be produced by the random slug method. Also, it should return an error the a custom slug is submitted and it's in the list on not allowed words.
+
+  'Future implementation'
 
 * Shortened urls can not be create to the local domain.
 
