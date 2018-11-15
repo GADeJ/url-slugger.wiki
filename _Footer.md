@@ -1,1 +1,1 @@
-`mock up project`
+Contact GADeJ with any questions
