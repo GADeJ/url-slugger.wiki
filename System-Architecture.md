@@ -1,4 +1,4 @@
-# System architecture:
+## System architecture:
 
 * Mysql
 * Yarn
@@ -10,11 +10,11 @@
      * "shortid"
      * "valid-url"
 
-# Future architecture:
+## Future architecture:
 
-nodemon
-eslint
-redis
-docker
-jenkins
+* nodemon
+* eslint
+* redis
+* docker
+* jenkins
 
