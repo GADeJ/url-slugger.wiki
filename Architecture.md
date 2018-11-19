@@ -4,7 +4,7 @@
 * nginx
 * Mysql
 * Yarn
-> [Application]
+> [Application - MVC]
 >  * Nodejs
 >    * Modules:
 >      * "body-parser"
