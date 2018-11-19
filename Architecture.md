@@ -1,7 +1,7 @@
 ## System architecture:
 
 ### AWS (micro instance - free tier)
-* nginx
+* Nginx
 * Mysql
 * Yarn
 > [Application - MVC]
@@ -17,10 +17,10 @@
 
 ## Future architecture:
 
-* eslint
+* Eslint
   * Linter
-* redis
+* Redis
   * Memory cache for high rate data access
-* jenkins
+* Jenkins
   * CI/CD
 
