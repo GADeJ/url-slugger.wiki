@@ -1,1 +1,12 @@
 # TODO
+
+1. Log status, state and errors
+2. Database of unallowable slugs/words
+3. Slug allowed characters ie: [0-9][a-z][A-Z]
+4. Unit, integration and function testing
+5. Linter
+6. SQL injection*
+7. 
+
+note: SQL vs NoSQl
+
