@@ -6,7 +6,9 @@
 4. Unit, integration and function testing
 5. Linter
 6. SQL injection*
-7. 
+7. CI/CD
+8. Better load balancing traffic/process
+9.
 
 note: SQL vs NoSQl
 
