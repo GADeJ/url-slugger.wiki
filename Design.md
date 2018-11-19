@@ -4,3 +4,4 @@ Design considerations and assumptions:
 * Front-end or UI omitted.
 * Selected RDBMS due to a continuous log of accessed slug.
 
+### Database:
