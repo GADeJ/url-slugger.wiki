@@ -1,6 +1,6 @@
 ## System architecture:
 
-### AWS (micro instance - free tier)
+### AWS (free tier micro instance)
 * Nginx
 * Mysql
 * Yarn
