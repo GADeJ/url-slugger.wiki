@@ -1,16 +1,18 @@
 ## System architecture:
 
+### AWS (micro instance - free tier)
 * nginx
 * Mysql
 * Yarn
-* Nodejs
-  * Modules:
-    * "body-parser"
-    * "express"
-    * "mysql"
-    * "shortid"
-    * "valid-url"
-    * dev: "nodemon"
+> [Application]
+>  * Nodejs
+>    * Modules:
+>      * "body-parser"
+>      * "express"
+>      * "mysql"
+>      * "shortid"
+>      * "valid-url"
+>      * dev: "nodemon"
 * Docker
 
 ## Future architecture:
